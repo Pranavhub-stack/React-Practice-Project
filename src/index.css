@@ -1,0 +1,60 @@
+
+
+
+ *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.Apph1{
+  text-align:center;
+  margin-top:30px;
+}
+
+#MainCard{
+  display:flex;
+  justify-content:center;
+  gap:50px;
+  margin-top:80px;
+}
+
+.Card1{
+  height:400px;
+  width:250px;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  background:white;
+  box-shadow:0 5px 20px #0000001a;
+  padding:10px;
+}
+
+.Card1:hover{
+  transform:translateY(-7px);
+  transition:0.5s;
+}
+
+.Card1 img{
+  height:180px;
+  object-fit:cover;
+}
+
+.Card1 h2{
+  text-align:center;
+  font-size:20px;
+}
+
+.Card1 p,
+.Card1 h4{
+  text-align:center;
+}
+
+.Card1 button{
+  padding:6px 10px;
+  margin:auto;
+  background:#007BFF;
+  border:none;
+  border-radius:5px;
+  color:white;
+}
