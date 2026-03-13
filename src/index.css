@@ -58,3 +58,16 @@
   border-radius:5px;
   color:white;
 }
+
+
+
+@media (max-width:600px) {
+    #MainCard{
+  display:flex;
+  flex-direction: column;
+  justify-content:center;
+  align-items: center;
+  gap:50px;
+  margin-top:80px;
+}
+}
